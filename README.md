@@ -1,8 +1,8 @@
 # 👨‍💻 Pietro
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedor Front-End`**
 
-Estou aprendendo programação e tenho interesse em desenvolvimento Front-End. Gosto de criar interfaces para a web e aprender colocando ideias em prática. No momento, estou estudando HTML, CSS, JavaScript, Git e Python.
+Estou aprendendo programação e tenho interesse em desenvolvimento Front-End. Gosto de criar interfaces para a web e aprender colocando ideias em prática. No momento, estou estudando HTML, CSS, JavaScript, Git e Python. Por enquanto, eu pretendo continuar no Front-End por um tempo, mas também busco trabalhar com outra area futuramente como FullStack.
 
 ---
 
