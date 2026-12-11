@@ -1,8 +1,6 @@
 # 👨‍💻 Pietro
 
-<p align="center">
-  <img src="./assets/front-end-banner.svg" alt="Desenvolvedor Front-End" />
-</p>
+**`Desenvolvedora FullStack`**
 
 Estou aprendendo programação e tenho interesse em desenvolvimento Front-End. Gosto de criar interfaces para a web e aprender colocando ideias em prática. No momento, estou estudando HTML, CSS, JavaScript, Git e Python.
 
