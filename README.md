@@ -18,21 +18,4 @@ Estou aprendendo programação e tenho interesse em desenvolvimento Front-End. G
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-## Estatísticas do GitHub
-
-<p>
-  <img
-    alt="Estatísticas do GitHub de Pietro"
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=PietroProtto&show_icons=true&include_all_commits=true&theme=default"
-  />
-  <img
-    alt="Linguagens mais usadas por Pietro"
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietroProtto&layout=compact&theme=default"
-  />
-</p>
-
----
-
 
