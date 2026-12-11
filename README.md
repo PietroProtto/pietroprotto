@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Pietro
+# 👨‍💻 Pietro
 
 **`Desenvolvedora FullStack`**
 
